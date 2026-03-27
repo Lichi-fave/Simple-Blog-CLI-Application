@@ -1,0 +1,3 @@
+This is my first blog post
+My name is Oluchukwu Anakor
+I am currently learning backend development under Learnable
