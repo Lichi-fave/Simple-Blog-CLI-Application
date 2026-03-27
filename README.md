@@ -1,7 +1,7 @@
 
 # My Simple Blog CLI Application
 
-This is a simple blog application you can run in your terminal. It allows you to write posts, list posts and clear posts.
+This is a simple blog application you can run in your terminal. It allows you to write posts, list posts and delete posts.
 
 ## How to use this CLI Application
 
